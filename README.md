@@ -14,8 +14,7 @@ Verified environment:
 | Python | 3.12 (Ubuntu 22.04) |
 | PyTorch | 2.5.1 |
 | CUDA | 12.4 |
-| GPU | RTX 4090 (24 GB) |
-| CPU / RAM | 16 vCPU Xeon Platinum 8358P / 120 GB |
+| GPU | RTX 5090 (32 GB) |
 
 Dependencies:
 

@@ -1,0 +1,9 @@
+# Core deep learning framework (verified on RTX 5090, CUDA 12.4, Python 3.12)
+torch==2.5.1
+
+# Numerical / data processing
+numpy
+scipy
+scikit-learn
+pyyaml
+tqdm
